@@ -1,0 +1,15 @@
+{
+  "pairs": 150,
+  "lastde_auroc": 0.998,
+  "precision": "fp32",
+  "weights": "facebook/opt-2.7b@905a4b602cda5c501f1b3a2650a4152680238254",
+  "dataset_sha256": "f8f1a84c1d430d5022d227ebc928f63ca13b020046cdb238b99a8531d1a4c3d4",
+  "author_commit": "ead6939e0e9382f9ce5aa1b33b936ee6c4e0605d",
+  "torch": "2.15.0+cu132",
+  "lastde": {
+    "embed_size": 3,
+    "epsilon_per_token": 10,
+    "tau_prime": 5,
+    "aggregation": "Std"
+  }
+}
