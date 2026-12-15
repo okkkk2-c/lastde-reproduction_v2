@@ -2,6 +2,14 @@
 
 Clean rebuild of the Lastde reproduction. The math in `src/lastde/core.py` is reused from the working prototype; the data/model/orchestration layers are being rebuilt for the full paper matrix.
 
+## 课程汇报与答疑
+
+- [中文版 PPT](presentations/Lastde-Reproduction-ZH.pptx) · [English slides](presentations/Lastde-Reproduction-EN.pptx)
+- [中文逐页讲解稿（在线阅读）](presentations/Lastde-Speaker-Guide-ZH.md) · [图文讲稿（PDF）](presentations/Lastde-Speaker-Guide-ZH.pdf)
+- [复现步骤与实验记录](docs/COURSE_REPRODUCTION_FOLLOWUP.md) · [9 组主实验结果](results/course_evidence/official_subset_all.csv)
+
+讲稿第 1 到 25 页对应同页码的幻灯片。第 26 页提供约 8 分钟和 12 分钟的排练路线，第 27 页解释关键公式和易混概念。
+
 ## Status
 
 - [x] Experiment matrix and GPU plan: `docs/EXPERIMENT_MATRIX.md`
