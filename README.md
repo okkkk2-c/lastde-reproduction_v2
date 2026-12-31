@@ -6,7 +6,7 @@ This course project reproduces selected experiments from [Xu et al. (ICLR 2025)]
 
 - [Final report (PPTX, 52 slides)](presentations/Lastde_Finalreport.pptx) covers the methods, reproduction results, diagnostic experiments and proposed improvements.
 - [Second presentation (PPTX, 49 slides)](presentations/Lastde_Second_Presentation.pptx) presents the multi-dataset replication and the smaller-model experiments.
-- [Team member contributions (XLSX, Chinese)](presentations/Lastde_final%E7%BB%84%E5%91%98%E5%88%86%E5%B7%A5%E8%A1%A8.xlsx) lists each member’s work and the corresponding slides in the final report.
+- [Team member contributions (XLSX)](presentations/Lastde_Team_Contributions.xlsx) lists each member’s work and the corresponding slides in the final report.
 
 ## Main results
 
